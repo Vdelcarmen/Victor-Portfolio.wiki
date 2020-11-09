@@ -12,8 +12,12 @@ CentOS is a linux based server that is very popular because of its quality and a
 ![](https://user-images.githubusercontent.com/74167623/98506501-a7d9bb80-2229-11eb-9f77-6e7a59f10bbb.png)
 
 Above is an installation error that can be solved by creating the virtual machine without and OS, you can create the virtual machine with its setting without having to install the OS, doing this removed this almost unsolvable error and allowed me to continue my install.
+
+https://user-images.githubusercontent.com/74167623/98506659-ff782700-2229-11eb-8d5b-e2e0e1dbff61.png
  
 In this Portion of the installation we are choosing the Software Selection, Installation Destination, Network settings and at a later part the user and root password.
+
+https://user-images.githubusercontent.com/74167623/98506776-4239ff00-222a-11eb-8cff-af068f031fb9.png
  
 If everything install properly this windows will appear showing you the Terminal or the non GUI version of the Cent OS server, here you will place your username and password credentials.
 
