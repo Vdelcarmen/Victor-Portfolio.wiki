@@ -91,7 +91,7 @@ In this example were only displaying Lines containing Mike we’re also using �
 
 Add $10 to Chet 's second contribution
 
-
+![](https://user-images.githubusercontent.com/74167623/98508400-6c40f080-222d-11eb-91b1-5fca40b042ef.png)
  
 Here were using awk to search for Chet specifically, we’re also using gsub which allows us to change the contents of the specified criteria, before the amount of the second contribution was 95 but after adding 10 to 95 it became 105.
 
