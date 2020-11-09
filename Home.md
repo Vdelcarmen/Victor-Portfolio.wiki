@@ -8,6 +8,10 @@ Below are examples of commands like grep, sed, awk and the installation process 
 centOS installation
 CentOS is a linux based server that is very popular because of its quality and affordability, this OS is a requirement in our Linux Administration class, all of the examples below were done using this operating system. 
  
+
+https://user-images.githubusercontent.com/74167623/98506501-a7d9bb80-2229-11eb-9f77-6e7a59f10bbb.png
+
+
 Above is an installation error that can be solved by creating the virtual machine without and OS, you can create the virtual machine with its setting without having to install the OS, doing this removed this almost unsolvable error and allowed me to continue my install.
  
 In this Portion of the installation we are choosing the Software Selection, Installation Destination, Network settings and at a later part the user and root password.
